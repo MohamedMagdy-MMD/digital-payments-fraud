@@ -2,7 +2,20 @@
 
 **Mohamed Magdy** · SQL Server · Power BI · DAX
 
-The existing control flagged 16 of 8,213 fraudulent payments. Every flag was correct, yet 99.81% of labelled fraud went undetected. This case examines the trade-off between detection coverage and review workload.
+**The existing flag caught only 16 of 8,213 fraudulent transactions in PaySim.**
+
+[![Digital payments and fraud detection · Transaction mix and value](previews/overview.png)](previews/overview.png)
+
+## Key insights
+
+- The synthetic dataset contains 6,362,620 transactions. Transfers account for 42.41% of value, while cash-outs lead by count.
+- Every flagged case was fraud, yet 8,197 cases went undetected. A simulated rule covering transfers and cash-outs of at least 200,000 units raised recall to 66.61%.
+
+## Business impact
+
+That rule would generate 1,197,669 alerts including 1,192,198 false positives. Pilot a ranked queue sized to analyst capacity and compare fraud value detected per review hour before expanding coverage.
+
+---
 
 ## Project files
 
@@ -29,3 +42,5 @@ This public edition contains selected analysis code. Source records, local conne
 [Download the PBIR report definition](power-bi/report-pbir.zip) · 2 report pages · 217 visual definitions
 
 This archive contains the report layout and field bindings. It excludes the semantic model, imported data, external images and custom branding. To render the visuals in Power BI Desktop, extract the archive and place a compatible model in a sibling folder named `digital-payments-fraud.SemanticModel`. Open `definition.pbir` inside the report folder. The layout alone cannot display live values.
+
+[View Mohamed Magdy’s portfolio](https://github.com/mohamedmagdyda-bot)
