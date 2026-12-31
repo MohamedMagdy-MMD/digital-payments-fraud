@@ -1,0 +1,15 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    ParamFraudThreshold[ThresholdAmount],
+    TREATAS({0,100000,200000,500000,1000000,10000000},ParamFraudThreshold[ThresholdAmount]),
+    "Alerts",[Simulated Alerts],
+    "TP",[Simulated True Positives],
+    "FP",[Simulated False Positives],
+    "FN",[Simulated Missed Fraud],
+    "Exposure",[Potential Detected Amount],
+    "Missed amount",[Simulated Missed Fraud Amount],
+    "Recall",[Simulated Detection Rate],
+    "Precision",[Simulated Precision],
+    "F1",[Simulated F1 Score]
+)
+ORDER BY ParamFraudThreshold[ThresholdAmount]
