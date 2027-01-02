@@ -15,13 +15,9 @@
 
 That rule would generate 1,197,669 alerts including 1,192,198 false positives. Pilot a ranked queue sized to analyst capacity and compare fraud value detected per review hour before expanding coverage.
 
-## Dataset & resources
+## Dataset
 
-[Open the project dataset on Kaggle](https://www.kaggle.com/datasets/ealaxi/paysim1) · [Power BI layout](power-bi/report-pbir.zip)
-
-Load the PaySim log `PS_20174392719_1491204439457_log.csv`. Check for 6,362,620 simulated transactions. Keep the fraud label separate from the existing detection flag.
-
-Select **Download** on Kaggle. Sign-in may be required. The published version may change.
+PaySim Synthetic Financial Transactions · [Download on Kaggle](https://www.kaggle.com/datasets/ealaxi/paysim1)
 
 ---
 
